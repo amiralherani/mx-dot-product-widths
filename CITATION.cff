@@ -3,11 +3,11 @@ message: "If you use this work, please cite it as below."
 title: "Exact accumulator widths for OCP MX dot products"
 type: software
 authors:
-  - family-names: Al-Herani
+  - family-names: Al Herani
     given-names: Amir
     orcid: "https://orcid.org/0009-0003-4962-3604"
-version: 1.0.0
-date-released: 2026-11-23
+version: 1.1.0
+date-released: 2026-11-29
 license: Apache-2.0
 repository-code: "https://github.com/amiralherani/mx-dot-product-widths"
 abstract: >-

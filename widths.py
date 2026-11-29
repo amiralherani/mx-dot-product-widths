@@ -38,7 +38,7 @@ FORMATS = {
     "MXFP8  E4M3": (8, float_values(4, 3, 7, (7,))),            # S.1111.111 is NaN
     "MXFP8  E5M2": (8, float_values(5, 2, 15, (0, 1, 2, 3))),   # S.11111.xx is Inf or NaN
     "MXINT8 (-127..127)": (8, [Fraction(i, 64) for i in range(128)]),
-    "MXINT8 (with -128)": (8, [Fraction(i, 64) for i in range(129)]),
+    "MXINT8 (with -128)": (8, [Fraction(i, 64) for i in range(129)]),   # magnitude 2 exists only as -2
 }
 
 
@@ -55,10 +55,12 @@ def analyse(vals):
 
 
 if __name__ == "__main__":
-    print(f"{'format':20s} {'largest':>8s} {'step':>8s} {'C':>12s} {'32*C*C':>24s} {'bits':>5s}")
+    print(f"{'format':20s} {'largest |v|':>11s} {'step':>8s} {'C':>12s} {'32*C*C':>24s} {'bits':>5s}")
     for name, (_, vals) in FORMATS.items():
         step, c, total, width = analyse(vals)
-        print(f"{name:20s} {str(max(vals)):>8s} {str(step):>8s} {c:12d} {total:24d} {width:5d}")
-    print("\nWitness for every row: both operand blocks hold the largest element 32 times.")
-    print("The sum is 32*C*C steps squared, which needs the width shown and overflows one bit less.")
-    print("Flip the sign of one block to get the same magnitude negative.")
+        print(f"{name:20s} {str(max(vals)):>11s} {str(step):>8s} {c:12d} {total:24d} {width:5d}")
+    print("\nWitness for every row: both operand blocks hold the most negative extreme element")
+    print("(-largest, or -2 for MXINT8 with -128) 32 times. The products are positive, the sum is")
+    print("32*C*C steps squared, and it needs the width shown and overflows one bit less.")
+    print("The negative end never needs more: for MXINT8 with -128 the range is [-520192, 524288].")
+    print("For mixed formats and other block sizes run verify_exhaustive.py.")

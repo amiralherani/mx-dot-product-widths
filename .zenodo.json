@@ -1,10 +1,10 @@
 {
   "title": "Exact accumulator widths for OCP MX dot products",
   "upload_type": "software",
-  "description": "How wide a two's-complement accumulator has to be so that the sum of 32 element products in an OCP Microscaling (MX) dot product is exact, for every MX element format, with a script that derives the table from the bit encodings.",
+  "description": "How wide a two's-complement accumulator has to be so that the sum of the element products of one block pair in an OCP Microscaling (MX) dot product is exact, for every MX element format and mixed-format pair, with scripts that derive every table from the bit encodings, and the adder-tree synthesis experiments.",
   "creators": [
     {
-      "name": "Al-Herani, Amir",
+      "name": "Al Herani, Amir",
       "orcid": "0009-0003-4962-3604"
     }
   ],
@@ -17,5 +17,6 @@
     "computer arithmetic",
     "dot product"
   ],
-  "related_identifiers": []
+  "related_identifiers": [],
+  "version": "1.1.0"
 }
