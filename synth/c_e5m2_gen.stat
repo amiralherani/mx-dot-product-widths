@@ -1,0 +1,24 @@
+
+5. Printing statistics.
+
+=== c_e5m2_gen ===
+
+   Number of wires:              10275
+   Number of wire bits:          16704
+   Number of public wires:          65
+   Number of public wire bits:    6494
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              10280
+     $_ANDNOT_                      11
+     $_AND_                        913
+     $_MUX_                          1
+     $_NAND_                      4103
+     $_NOR_                         10
+     $_NOT_                          1
+     $_ORNOT_                       39
+     $_OR_                        1108
+     $_XNOR_                      1412
+     $_XOR_                       2682
+

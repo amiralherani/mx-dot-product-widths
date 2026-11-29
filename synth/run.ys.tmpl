@@ -1,0 +1,5 @@
+read_verilog TOP.v
+synth -flatten -top TOP
+abc -g AND,NAND,OR,NOR,XOR,XNOR,ANDNOT,ORNOT,MUX
+opt_clean
+tee -o TOP.stat stat

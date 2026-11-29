@@ -1,0 +1,23 @@
+
+5. Printing statistics.
+
+=== e4m3_gen ===
+
+   Number of wires:               6025
+   Number of wire bits:           8508
+   Number of public wires:          35
+   Number of public wire bits:    2518
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               6033
+     $_ANDNOT_                       7
+     $_AND_                        512
+     $_MUX_                          1
+     $_NAND_                      2427
+     $_NOR_                          9
+     $_ORNOT_                        6
+     $_OR_                         650
+     $_XNOR_                       826
+     $_XOR_                       1595
+
